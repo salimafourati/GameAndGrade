@@ -1,0 +1,46 @@
+# PyCharm and IDE
+.idea/
+.vscode/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Copyrighted music
+*.mp3
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dataset pending copyright verification
+data/Gaming_Academic_Performance_updated.csv
+data/students_clusters.csv
+
+# Third-party academic materials
+dashboard/documents/*.pdf
+
+# Third-party audio
+*.mp3
