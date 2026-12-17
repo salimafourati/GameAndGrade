@@ -1,8 +1,8 @@
-\# 🎮 Game \& Grade
+﻿# 🎮 Game & Grade
 
 
 
-\### Gaming Meets Machine Learning
+### Gaming Meets Machine Learning
 
 
 
@@ -10,11 +10,11 @@ An end-to-end Machine Learning and Generative AI platform exploring the relation
 
 
 
-\## Overview
+## Overview
 
 
 
-Game \& Grade combines data science, predictive modeling, interactive simulations, and artificial intelligence to investigate how gaming and everyday habits are associated with students' academic performance.
+Game & Grade combines data science, predictive modeling, interactive simulations, and artificial intelligence to investigate how gaming and everyday habits are associated with students' academic performance.
 
 
 
@@ -22,37 +22,37 @@ The project transforms traditional Machine Learning experiments into an interact
 
 
 
-\## Key Features
+## Key Features
 
 
 
-\- Exploratory Data Analysis (EDA)
+- Exploratory Data Analysis (EDA)
 
-\- Data cleaning and preprocessing
+- Data cleaning and preprocessing
 
-\- Feature selection and hyperparameter optimization
+- Feature selection and hyperparameter optimization
 
-\- Academic performance classification
+- Academic performance classification
 
-\- Academic grade prediction
+- Academic grade prediction
 
-\- Student behavioral clustering
+- Student behavioral clustering
 
-\- Interactive 3D algorithm visualizations
+- Interactive 3D algorithm visualizations
 
-\- Personalized academic simulations
+- Personalized academic simulations
 
-\- Simulation history and scenario comparison
+- Simulation history and scenario comparison
 
-\- Local RAG-powered AI chatbot
-
-
-
-\## Dataset
+- Local RAG-powered AI chatbot
 
 
 
-The project uses the \*\*Gaming vs Academic Performance\*\* dataset available on Kaggle.
+## Dataset
+
+
+
+The project uses the **Gaming vs Academic Performance** dataset available on Kaggle.
 
 
 
@@ -72,11 +72,11 @@ The dataset includes gaming habits, study hours, sleep duration, attendance, str
 
 
 
-\[Original dataset on Kaggle](https://www.kaggle.com/datasets/aiexplorer77/gaming-vs-academic-performance)
+[Original dataset on Kaggle](https://www.kaggle.com/datasets/aiexplorer77/gaming-vs-academic-performance)
 
 
 
-\## Machine Learning Methodology
+## Machine Learning Methodology
 
 
 
@@ -84,7 +84,7 @@ The project implements three complementary Machine Learning approaches.
 
 
 
-\### Classification — Supervised Learning
+### Classification — Supervised Learning
 
 
 
@@ -92,11 +92,11 @@ Prediction of three academic performance levels: Low, Medium, and High.
 
 
 
-\- K-Nearest Neighbors (KNN)
+- K-Nearest Neighbors (KNN)
 
-\- Support Vector Machine (SVM)
+- Support Vector Machine (SVM)
 
-\- Multi-Layer Perceptron (MLP)
+- Multi-Layer Perceptron (MLP)
 
 
 
@@ -104,7 +104,7 @@ The experimental protocol includes a stratified 75/25 train-test split, four-fol
 
 
 
-\### Regression — Supervised Learning
+### Regression — Supervised Learning
 
 
 
@@ -112,13 +112,13 @@ Linear Regression is used to estimate continuous academic grades based on studen
 
 
 
-\### Clustering — Unsupervised Learning
+### Clustering — Unsupervised Learning
 
 
 
-\- K-Means
+- K-Means
 
-\- Agglomerative Hierarchical Clustering (AHC)
+- Agglomerative Hierarchical Clustering (AHC)
 
 
 
@@ -126,11 +126,11 @@ These algorithms identify behavioral profiles without using academic grades as c
 
 
 
-\## Experimental Results
+## Experimental Results
 
 
 
-\### Classification
+### Classification
 
 
 
@@ -150,13 +150,13 @@ The MLP was selected based on its highest cross-validation macro F1-score.
 
 
 
-\- Test accuracy: \*\*86.04%\*\*
+- Test accuracy: **86.04%**
 
-\- Cross-validation macro F1-score: \*\*87.66%\*\*
+- Cross-validation macro F1-score: **87.66%**
 
 
 
-\### Regression
+### Regression
 
 
 
@@ -172,7 +172,7 @@ The MLP was selected based on its highest cross-validation macro F1-score.
 
 
 
-\### Clustering
+### Clustering
 
 
 
@@ -210,7 +210,7 @@ These results indicate associations rather than causal relationships.
 
 
 
-\## Interactive Dashboard
+## Interactive Dashboard
 
 
 
@@ -218,7 +218,7 @@ The platform provides a gaming-inspired interface designed to make Machine Learn
 
 
 
-\### Overview
+### Overview
 
 
 
@@ -226,7 +226,7 @@ Explore the main indicators and experimental results.
 
 
 
-\### Data Explorer
+### Data Explorer
 
 
 
@@ -234,7 +234,7 @@ Discover dataset characteristics, statistical distributions, and correlations.
 
 
 
-\### ML Lab
+### ML Lab
 
 
 
@@ -242,7 +242,7 @@ Explore six Machine Learning algorithms through interactive 3D educational visua
 
 
 
-\### Simulator
+### Simulator
 
 
 
@@ -250,7 +250,7 @@ Modify student characteristics and obtain estimated academic grades, predicted p
 
 
 
-\### Player Profiles
+### Player Profiles
 
 
 
@@ -258,7 +258,7 @@ Explore and compare the behavioral groups identified through clustering.
 
 
 
-\### Game Companion
+### Game Companion
 
 
 
@@ -266,7 +266,7 @@ Interact with a local AI chatbot dedicated to Machine Learning education, data a
 
 
 
-\## Generative AI \& RAG
+## Generative AI & RAG
 
 
 
@@ -278,15 +278,15 @@ It offers five specialized modes:
 
 
 
-\- Professor
+- Professor
 
-\- Data Scientist
+- Data Scientist
 
-\- Academic Coach
+- Academic Coach
 
-\- Project Defense
+- Project Defense
 
-\- Research
+- Research
 
 
 
@@ -294,7 +294,7 @@ The chatbot complements the trained Machine Learning models rather than replacin
 
 
 
-\## Technology Stack
+## Technology Stack
 
 
 
@@ -324,7 +324,7 @@ The chatbot complements the trained Machine Learning models rather than replacin
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -354,11 +354,11 @@ GameAndGrade/
 
 
 
-\## Installation
+## Installation
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -372,7 +372,7 @@ cd GameAndGrade
 
 
 
-\### 2. Create a Python environment
+### 2. Create a Python environment
 
 
 
@@ -386,7 +386,7 @@ conda activate gamegrade
 
 
 
-\### 3. Install dependencies
+### 3. Install dependencies
 
 
 
@@ -398,11 +398,11 @@ pip install -r requirements.txt
 
 
 
-\### 4. Download the dataset
+### 4. Download the dataset
 
 
 
-Download the original dataset from Kaggle and place `Gaming\_Academic\_Performance\_updated.csv` inside the `data/` directory.
+Download the original dataset from Kaggle and place `Gaming_Academic_Performance_updated.csv` inside the `data/` directory.
 
 
 
@@ -410,7 +410,7 @@ Generate any required derived datasets by running the Machine Learning notebook.
 
 
 
-\### 5. Launch the dashboard
+### 5. Launch the dashboard
 
 
 
@@ -430,7 +430,7 @@ http://localhost:5000
 
 
 
-\### 6. Enable the AI chatbot
+### 6. Enable the AI chatbot
 
 
 
@@ -438,45 +438,45 @@ Install Ollama from https://ollama.com and download the Qwen model required by t
 
 
 
-\## Limitations
+## Limitations
 
 
 
-\- The experiments rely on a single dataset.
+- The experiments rely on a single dataset.
 
-\- Statistical associations do not establish causality.
+- Statistical associations do not establish causality.
 
-\- Clustering results indicate relatively weak separation between behavioral profiles.
+- Clustering results indicate relatively weak separation between behavioral profiles.
 
-\- Generalization to other student populations requires further validation.
+- Generalization to other student populations requires further validation.
 
-\- AI-generated responses may contain inaccuracies.
-
-
-
-\## Future Improvements
+- AI-generated responses may contain inaccuracies.
 
 
 
-\- External dataset validation
-
-\- Explainable AI using SHAP
-
-\- Advanced predictive models
-
-\- Improved RAG retrieval and response evaluation
-
-\- Cloud deployment
-
-\- Personalized academic recommendations
+## Future Improvements
 
 
 
-\## Development Approach
+- External dataset validation
+
+- Explainable AI using SHAP
+
+- Advanced predictive models
+
+- Improved RAG retrieval and response evaluation
+
+- Cloud deployment
+
+- Personalized academic recommendations
 
 
 
-Game \& Grade is an academic Machine Learning project extended into an interactive AI-powered platform.
+## Development Approach
+
+
+
+Game & Grade is an academic Machine Learning project extended into an interactive AI-powered platform.
 
 
 
@@ -484,13 +484,13 @@ AI-assisted development tools were used to support the implementation of the das
 
 
 
-\## Authors
+## Authors
 
 
 
-\*\*Salima Fourati\*\*  
+**Salima Fourati**  
 
-\*\*Rahma Saidi\*\*
+**Rahma Saidi**
 
 
 
@@ -504,17 +504,18 @@ Academic Year 2026–2027
 
 
 
-\## Acknowledgments
+## Acknowledgments
 
 
 
-\- The original dataset creator, aiexplorer77.
+- The original dataset creator, aiexplorer77.
 
-\- The open-source Machine Learning and Generative AI communities.
+- The open-source Machine Learning and Generative AI communities.
 
 
 
-\---
+---
+
 
 
 
