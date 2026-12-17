@@ -57,13 +57,9 @@ The project uses the **Gaming vs Academic Performance** dataset available on Kag
 
 
 | Characteristic | Value |
-
 |---|---:|
-
 | Original observations | 8,000 |
-
 | Original variables | 14 |
-
 | Observations after preprocessing | 7,761 |
 
 
@@ -135,13 +131,9 @@ These algorithms identify behavioral profiles without using academic grades as c
 
 
 | Model | Optimized CV F1-score | Test F1-score |
-
 |---|---:|---:|
-
 | KNN | 83.06% | 83.02% |
-
 | SVM | 87.50% | 86.58% |
-
 | MLP | 87.66% | 86.21% |
 
 
@@ -161,13 +153,9 @@ The MLP was selected based on its highest cross-validation macro F1-score.
 
 
 | Metric | Result |
-
 |---|---:|
-
 | R² | 0.9097 |
-
 | MAE | 5.1973 |
-
 | RMSE | 6.5427 |
 
 
@@ -177,11 +165,8 @@ The MLP was selected based on its highest cross-validation macro F1-score.
 
 
 | Algorithm | Silhouette Score | Davies-Bouldin Index |
-
 |---|---:|---:|
-
 | K-Means | 0.2105 | 1.7668 |
-
 | Hierarchical Clustering | 0.1866 | 1.8929 |
 
 
@@ -191,17 +176,11 @@ Two behavioral profiles were identified using K-Means.
 
 
 | Characteristic | Intensive Gaming | Moderate Gaming |
-
 |---|---:|---:|
-
 | Students | 3,966 | 3,795 |
-
 | Daily gaming hours | 6.04 | 2.18 |
-
 | Daily study hours | 5.34 | 5.45 |
-
 | Addiction score | 14.06 | 5.97 |
-
 | Average academic grade | 54.97 | 76.09 |
 
 
@@ -299,27 +278,16 @@ The chatbot complements the trained Machine Learning models rather than replacin
 
 
 | Category | Technologies |
-
 |---|---|
-
 | Programming | Python, JavaScript |
-
 | Machine Learning | Scikit-learn, SciPy |
-
 | Data Analysis | Pandas, NumPy |
-
 | Data Visualization | Matplotlib, Seaborn |
-
 | Backend | Flask |
-
 | Frontend | HTML, CSS, JavaScript |
-
 | Database | SQLite |
-
 | Generative AI | Qwen, Ollama, RAG |
-
 | Development | PyCharm, Jupyter Notebook |
-
 | Version Control | Git, GitHub |
 
 
@@ -515,6 +483,7 @@ Academic Year 2026–2027
 
 
 ---
+
 
 
 
